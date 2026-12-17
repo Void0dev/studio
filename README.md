@@ -23,6 +23,17 @@ Start with [how to fix a vibe-coded app that keeps breaking](fix-vibe-coded-app.
 | [Fix or rewrite, and the cost](vibe-coding-cleanup-cost.md) | What to repair, whom to hire, how to estimate |
 | [Developer handover template](developer-handover-template.md) | What to send to a developer for an estimate |
 
+## Deploy and run it reliably
+
+| Guide | Problem it solves |
+| --- | --- |
+| [Why AI agents write bad deploy scripts](ai-agent-deploy-scripts.md) | Releases depend on a script and one laptop |
+| [Coolify and GitHub Actions](coolify-github-actions-deploy.md) | How to set up a minimal CI/CD pipeline |
+| [Database migrations with AI agents](database-migrations-ai-agents.md) | The agent changes the database directly |
+| [Observability for a small app](observability-for-small-apps.md) | Customers report failures before you see them |
+| [Structured logging and error tracking](structured-logging-error-tracking.md) | Nobody can tell what went wrong |
+| [AI agent observability](ai-agent-observability.md) | The agent's mistakes and costs are invisible |
+
 ## Plan AI automation
 
 | Document | Question it answers |

@@ -13,6 +13,8 @@ To stabilize a vibe-coded app, stop adding features, save a working version, pro
 | Customers pay but get no access | [Stripe webhook not working](stripe-webhook-not-working.md) |
 | A key or password was exposed | [Leaked API key](leaked-api-key.md) |
 | Users may see each other's data | [Supabase RLS check](supabase-rls-disabled.md) |
+| Releases break the app or depend on a script | [Deploy scripts and what to use instead](ai-agent-deploy-scripts.md) |
+| You learn about failures from customers | [Observability for a small app](observability-for-small-apps.md) |
 | It became slow with real users | [Slow app](slow-vibe-coded-app.md) |
 
 ## Why fixes break other features
